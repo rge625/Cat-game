@@ -48,3 +48,67 @@ body:not(.room-mode) #world{opacity:.6}body:not(.room-mode) .workspace{backgroun
 
 @media(min-width:1101px){.feed-menu{left:auto;right:262px;transform:none}}
 @media(min-width:701px) and (max-width:1100px){.feed-menu{left:auto;right:22px;transform:none;bottom:189px;width:260px}}
+
+/* Smaller phone overlays leave the middle of the room open. */
+@media(max-width:700px){
+ .topbar{top:10px;left:14px;right:14px;height:34px}
+ .breadcrumb{font-size:17px;padding-left:36px}
+ .breadcrumb>.cafe-wordmark-sub{font-size:8px}
+ .mobile-cafe-logo{width:28px;height:32px;top:-2px}
+ .topbar-actions{gap:5px}.top-help{padding:6px}
+ .coin-balance{padding:5px 8px}
+ .room-welcome{top:73px;left:14px}
+ .room-welcome h1{font-size:17px;letter-spacing:-.5px}
+ .room-welcome .eyebrow{font-size:6px;letter-spacing:1px}
+ .room-tools{margin-top:8px;gap:4px}
+ .room-tools button{padding:5px 7px}
+ .floating-status{top:72px;right:12px;width:116px;padding:9px;border-radius:11px}
+ .floating-status .panel-heading h2{font-size:10px;white-space:nowrap}
+ .floating-status .status-chip{top:-17px;font-size:6px;padding:3px 4px}
+ .floating-status .status-list{gap:7px;margin-top:9px}
+ .floating-status .stat-label{font-size:9px;margin-bottom:3px}
+ .floating-status .stat-label>span:first-child{gap:4px}
+ .floating-status .stat-label>span:last-child{font-size:8px}
+ .floating-status .stat-label>span:last-child>span{display:none}
+ .floating-status .stat-label svg{width:9px;height:9px}
+ .floating-status .bar{height:3px}
+ .mini-bond{font-size:7px;margin:9px 0 5px;gap:4px;line-height:1.4}
+ .mini-bond svg{width:10px;height:10px;flex-shrink:0}
+ .care-kit-link{font-size:7px;margin-top:9px;padding:6px 3px;line-height:1.4}
+ .floating-joys{right:12px;bottom:190px;width:108px;padding:9px 8px;border-radius:10px}
+ .floating-joys .panel-heading{gap:3px;align-items:flex-start}
+ .floating-joys h2{font-size:9px;line-height:1.3;max-width:74px}
+ .floating-joys .panel-heading>span{font-size:7px;padding-top:1px}
+ .floating-joys .joy-icons{margin:7px 0;gap:3px}
+ .floating-joys .joy-icons>span{font-size:7px;gap:3px}
+ .floating-joys .joy-icons svg{width:10px;height:10px}
+ .floating-joys .btn{font-size:8px;line-height:1.4;padding:5px 3px;min-height:29px}
+ .quick-games{left:12px;top:auto;bottom:190px;width:108px;gap:5px}
+ .quick-game{padding:7px 6px;gap:5px;border-radius:9px}
+ .quick-game>.icon svg{width:13px;height:13px}
+ .quick-game>span:nth-child(2){font-size:9px}
+ .quick-game small{font-size:7px;margin-top:2px}
+ .cafe-shortcut{font-size:7px;padding:6px 3px;gap:4px}
+ .cafe-shortcut svg{width:10px;height:10px}
+ .companion-dock{left:50%;bottom:70px;width:calc(100% - 48px);max-width:320px;padding:9px 12px 8px;border-radius:13px}
+ .dock-title{margin-bottom:7px}.dock-title h2{font-size:15px;gap:6px}
+ .dock-title h2>span{font-size:7px;padding:3px 5px}.dock-title p{display:none}
+ .dock-title button{padding:6px}.dock-title button svg{width:11px;height:11px}
+ .companion-dock .care-actions{gap:6px}
+ .companion-dock .action{font-size:9px;gap:4px;min-height:43px}
+ .companion-dock .action-icon{width:30px;height:27px;border-radius:9px}
+ .companion-dock .action-icon svg{width:15px;height:15px}
+ .room-hint{bottom:174px;left:50%;font-size:7px;gap:4px}
+ .room-hint svg{width:10px;height:10px}.room-hint span{max-width:250px}
+ .world-speech{font-size:8px;padding:6px 9px;max-width:145px;border-radius:10px}
+ .sidebar{left:12px;right:12px;bottom:8px!important;height:50px;padding:4px 6px;border-radius:15px}
+ .sidebar .nav-link{font-size:7px;padding:4px 2px;gap:2px;border-radius:10px}
+ .sidebar .nav-link svg{width:15px;height:15px}
+ .feed-menu{bottom:184px;width:min(260px,calc(100% - 36px));padding:11px}
+ #toast{bottom:176px;font-size:10px;max-width:calc(100% - 32px)}
+}
+@media(max-width:700px) and (max-height:740px){
+ .room-welcome{top:67px}.floating-status{top:67px}
+ .quick-games,.floating-joys{bottom:184px}
+ .room-hint{bottom:169px}.feed-menu{bottom:179px}
+}

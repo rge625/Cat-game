@@ -60,7 +60,13 @@
       "date": "2026-11-02",
       "title": "Static geometry batching, cached shadows, adaptive resolution, and responsive camera",
       "github_branch": "v0.6.1"
+    },
+    {
+      "version": "0.6.2",
+      "date": "2026-12-05",
+      "title": "Smaller phone overlays and sharper mobile rendering",
+      "github_branch": "v0.6.2"
     }
   ],
-  "updated": "2026-11-02"
+  "updated": "2026-12-05"
 }

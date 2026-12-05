@@ -66,5 +66,5 @@ assert.ok(lastScene.getObjectByName('Visible garden sun'),'An outdoor sun must e
 room.setActive(false);assert.equal(canvas.tabIndex,-1);
 room.setActive(true);assert.equal(canvas.tabIndex,0);
 room.dispose();
-canvas.clientWidth=390;const phoneRoom=context.createCafeRoom({canvas,onStroke:()=>{}});phoneRoom.sync({...context.CAFE_CATS[0],accessory:'none'});assert.ok(+canvas.dataset.renderScale<=1,'Phone pixel density must start capped');phoneRoom.dispose();
+canvas.clientWidth=390;context.devicePixelRatio=3;const phoneRoom=context.createCafeRoom({canvas,onStroke:()=>{}});phoneRoom.sync({...context.CAFE_CATS[0],accessory:'none'});assert.equal(+canvas.dataset.renderScale,2,'High-density phone screens should start at crisp 2x resolution');for(let i=0;i<160;i++)draw(now+=100);assert.ok(+canvas.dataset.renderScale>=1.25,'Adaptive quality must not blur a high-density phone below its clarity floor');assert.ok(canvas.clientWidth*canvas.clientHeight*(+canvas.dataset.renderScale)**2<=1600000,'Phone rendering must respect its pixel budget');phoneRoom.dispose();
 console.log('Passed: hover petting, touch petting, orbit separation, cancellation, second-touch handling, keyboard focus, all resident models, save migration, interior camera bounds, transparent glass, and the garden sun.');
