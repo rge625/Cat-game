@@ -78,6 +78,12 @@
       "date": "2026-12-05",
       "title": "Top check-in toggle and a smaller wandering cat",
       "github_branch": "v0.6.4"
+    },
+    {
+      "version": "0.6.5",
+      "date": "2026-12-05",
+      "title": "Proportional heart stats, sculpted anatomy, smoother walking and care animations",
+      "github_branch": "v0.6.5"
     }
   ],
   "updated": "2026-12-05"

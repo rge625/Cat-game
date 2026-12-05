@@ -21,6 +21,8 @@ context.THREE.Raycaster=class{setFromCamera(){}intersectObjects(){return hitCat?
 context.THREE.TextureLoader=class{load(){return new context.THREE.Texture()}};
 vm.runInContext(fs.readFileSync(new URL('dist/cafe-cats.js',import.meta.url),'utf8'),context);
 vm.runInContext(fs.readFileSync(new URL('dist/cat-motion.js',import.meta.url),'utf8'),context);
+vm.runInContext(fs.readFileSync(new URL('dist/cat-actions.js',import.meta.url),'utf8'),context);
+vm.runInContext(fs.readFileSync(new URL('dist/cat-anatomy.js',import.meta.url),'utf8'),context);
 vm.runInContext(fs.readFileSync(new URL('dist/cat-model.js',import.meta.url),'utf8'),context);
 vm.runInContext(fs.readFileSync(new URL('dist/room3d.js',import.meta.url),'utf8'),context);
 const oldSave={version:1,coins:387,selected:1,cats:[{xp:21},{hunger:33,xp:79,accessory:'bow'},{xp:9}],inventory:{kibble:4,medicine:2},owned:['bow'],daily:{date:'2026-11-02'}};
