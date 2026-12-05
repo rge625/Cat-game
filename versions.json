@@ -90,6 +90,12 @@
       "date": "2026-12-05",
       "title": "Feather wand chase with paw swats and a smooth return to idle",
       "github_branch": "v0.6.6"
+    },
+    {
+      "version": "0.6.7",
+      "date": "2026-12-05",
+      "title": "User-uploaded textured cat, resident coat adaptation and runtime animation rig",
+      "github_branch": "v0.6.7"
     }
   ],
   "updated": "2026-12-05"

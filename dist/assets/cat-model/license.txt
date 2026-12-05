@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cat 3D Model (FREE)
+* source:	https://sketchfab.com/3d-models/cat-3d-model-free-0db8c53b5b3d474b8a7c90e2350994f6
+* author:	Empire (https://sketchfab.com/empire2ofearth)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cat 3D Model (FREE)" (https://sketchfab.com/3d-models/cat-3d-model-free-0db8c53b5b3d474b8a7c90e2350994f6) by Empire (https://sketchfab.com/empire2ofearth) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

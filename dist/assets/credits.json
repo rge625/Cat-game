@@ -33,5 +33,15 @@
     "source": "https://unpkg.com/three@0.160.1/examples/jsm/loaders/RGBELoader.js",
     "license": "MIT",
     "note": "Imports adapted to the bundled Three.js global; license in dist/vendor/THREE-LICENSE.txt"
+  },
+  "cat_model": {
+    "asset": "cat-model/scene.gltf",
+    "title": "Cat 3D Model (FREE)",
+    "author": "Empire",
+    "source": "https://sketchfab.com/3d-models/cat-3d-model-free-0db8c53b5b3d474b8a7c90e2350994f6",
+    "author_url": "https://sketchfab.com/empire2ofearth",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "User-supplied download; rescaled, recolored per resident, converted to physically lit rendering, and given an approximate runtime skeleton with care and chase poses. Original geometry and texture retained in the asset folder."
   }
 }
