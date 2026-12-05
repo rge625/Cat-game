@@ -1,6 +1,6 @@
 /* Care gestures share one clock so repeated strokes sustain a pose. */
 window.createCafeActions=function(){
- const durations={eat:6,pet:3,rest:15};let kind='',time=0,heading=0,previous={},lastMix={};
+ const durations={eat:6,pet:3,rest:15,play:10};let kind='',time=0,heading=0,previous={},lastMix={};
  const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
  return {
   start(next,facing=0){if(!durations[next])return false;if(next===kind){time=Math.min(time,next==='pet'?.8:1)}else{previous={...lastMix};kind=next;time=0;heading=facing}return true},
@@ -11,4 +11,16 @@ window.createCafeActions=function(){
   },
   clear(){kind='';time=0;previous={};lastMix={}},get active(){return !!kind},duration:next=>durations[next]||0
  }
+};
+/* A closed, compact chase path returns to the roaming position without a jump. */
+window.cafePlayFrame=function(time,reducedMotion=false){
+ const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+ const keys=[[0,0,0],[1,0,0],[2.9,-.26,.32],[4,-.26,.32],[5.8,.26,.36],[7,.26,.36],[8.8,0,0],[10,0,0]];
+ let i=0;while(i<keys.length-2&&time>keys[i+1][0])i++;
+ const a=keys[i],b=keys[i+1],u=smooth((time-a[0])/(b[0]-a[0]));
+ const x=reducedMotion?0:a[1]+(b[1]-a[1])*u,z=reducedMotion?0:a[2]+(b[2]-a[2])*u;
+ const swat=Math.max(0,1-Math.abs(time-3.45)/.55,1-Math.abs(time-6.45)/.55);
+ return {x,z,heading:Math.atan2(b[1]-a[1],b[2]-a[2]),swat:reducedMotion?swat*.3:swat,
+  toyX:x+Math.sin(time*(reducedMotion?1.2:3.8))*(reducedMotion?.06:.18),
+  toyZ:z+.49,toyY:.24+(reducedMotion?.025:.10)*(1+Math.sin(time*4.8))};
 };

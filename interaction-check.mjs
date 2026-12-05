@@ -71,3 +71,17 @@ room.setActive(true);assert.equal(canvas.tabIndex,0);
 room.dispose();
 canvas.clientWidth=390;context.devicePixelRatio=3;const phoneRoom=context.createCafeRoom({canvas,onStroke:()=>{}});phoneRoom.sync({...context.CAFE_CATS[0],accessory:'none'});assert.equal(+canvas.dataset.renderScale,2,'High-density phone screens should start at crisp 2x resolution');for(let i=0;i<160;i++)draw(now+=100);assert.ok(+canvas.dataset.renderScale>=1.25,'Adaptive quality must not blur a high-density phone below its clarity floor');assert.ok(canvas.clientWidth*canvas.clientHeight*(+canvas.dataset.renderScale)**2<=1600000,'Phone rendering must respect its pixel budget');phoneRoom.dispose();
 console.log('Passed: hover petting, touch petting, orbit separation, cancellation, second-touch handling, keyboard focus, all resident models, save migration, interior camera bounds, transparent glass, and the garden sun.');
+
+context.matchMedia=()=>({matches:false});
+const playRoom=context.createCafeRoom({canvas,onStroke:()=>{}});
+playRoom.sync({...context.CAFE_CATS[0],sick:false,accessory:'none'});playRoom.act('play');
+let visibleFrames=0,movingFrames=0,swatFrames=0;
+for(let i=0;i<115;i++){draw(now+=100);if(canvas.dataset.featherVisible==='true')visibleFrames++;if(canvas.dataset.catPose==='play'&&canvas.dataset.catMoving==='true')movingFrames++;if(+canvas.dataset.catSwat>.5)swatFrames++}
+assert.ok(visibleFrames>60&&movingFrames>20&&swatFrames>0,'Play must render a toy, chase it and swat');
+assert.equal(canvas.dataset.featherVisible,'false','The toy must disappear after play');
+playRoom.act('play');draw(now+=100);playRoom.setActive(false);playRoom.setActive(true);draw(now+=100);
+assert.equal(canvas.dataset.featherVisible,'false','Leaving the room must cancel the toy');
+playRoom.sync({...context.CAFE_CATS[0],sick:true,accessory:'none'});playRoom.act('play');for(let i=0;i<5;i++)draw(now+=100);
+assert.notEqual(canvas.dataset.catPose,'play','Sick cats must not begin the chase');
+playRoom.dispose();
+console.log('Passed: rendered toy, chase and paw swats; completion, page cancellation, and sickness gating.');

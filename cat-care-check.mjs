@@ -29,3 +29,13 @@ for(let i=0;i<160;i++)actions.update(.1);
 assert.equal(actions.active,false,'Rest must finish and allow roaming again');
 actions.start('eat');actions.clear();assert.equal(actions.active,false);
 console.log('Passed: sustained pet strokes, smooth care envelopes, locked feeding direction, timed rest, and cancellation.');
+
+const play=context.cafePlayFrame;
+assert.equal(play(0).x,0);assert.equal(play(10).z,0);
+let pathDistance=0,prev=play(0);
+for(let t=.01;t<=10;t+=.01){const p=play(t);assert.ok(Math.abs(p.x)<=.261&&p.z>=0&&p.z<=.361,'Chase must stay in its compact play area');pathDistance+=Math.hypot(p.x-prev.x,p.z-prev.z);assert.ok(Math.hypot(p.x-prev.x,p.z-prev.z)<.015,'Chase cannot jump');prev=p;assert.equal(play(t,true).x,0);assert.equal(play(t,true).z,0)}
+assert.ok(pathDistance>1,'Play must actually chase rather than only pose');
+assert.ok(play(3.45).swat>.99&&play(6.45).swat>.99);
+actions.start('play');let maxWeight=0;for(let i=0;i<101;i++){const f=actions.update(.1);maxWeight=Math.max(maxWeight,f.actionWeight)}
+assert.equal(maxWeight,1);assert.equal(actions.active,false);
+console.log('Passed: compact closed chase path, continuous movement, two paw swats, reduced motion and play completion.');

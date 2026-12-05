@@ -110,10 +110,11 @@
    const weights=[p*(1-eat)*(1-rest),eat*(1-rest),rest],standing=weights[0]+weights[1];
    weights.forEach((v,i)=>body.morphTargetInfluences[i]=v);
    if(weights.some((v,i)=>Math.abs(v-lastHair[i])>.001)){const a=bodyHairs.attribute.array;for(let i=0;i<a.length;i++){a[i]=bodyHairs.sit[i];for(let j=0;j<3;j++)a[i]+=(bodyHairs.targets[j][i]-bodyHairs.sit[i])*weights[j]}bodyHairs.attribute.needsUpdate=true;lastHair=[...weights]}
+   const swat=motion.swat||0,playing=motion.actionMix?.play??(action==='play'?weight:0);
    const breath=Math.sin(clock*1.7)*.007*rest,chew=(Math.sin(clock*15)*.5+.5)*eat;
-   body.rotation.z=Math.sin(phase*2)*.008*standing+Math.sin(clock*3)*.025*pet;body.scale.y=1+breath;
+   body.rotation.z=Math.sin(phase*2)*.008*standing+Math.sin(clock*3)*.025*pet;body.scale.y=1+breath-.05*swat;
    head.position.set(Math.sin(clock*3)*.035*pet,1.43-.25*weights[0]-.92*weights[1]-.94*rest+chew*.009+breath,.16+.34*weights[0]+.64*weights[1]+.38*rest);
-   head.rotation.set(.58*eat-.13*pet-.04*rest,-Math.sin(clock*2)*.018*pet,Math.sin(clock*3)*.09*pet-.08*rest);
+   head.rotation.set(.58*eat-.13*pet-.04*rest-.12*playing,-Math.sin(clock*2)*.018*pet+Math.sin(clock*3.8)*.13*playing,Math.sin(clock*3)*.09*pet-.08*rest);
    skull.morphTargetInfluences[0]=chew;
    for(const leg of legs){const {hip,knee,paw,a,b,front,side}=leg;const step=A.foot(phase+leg.offset*Math.PI*2);
     let hy=front?.86+(.84-.86)*standing:.52+(.78-.52)*standing,hz=front?.31+(.32-.31)*standing:-.16+(-.62+.16)*standing;
@@ -122,11 +123,12 @@
     let footZ=(front?.35:.11)*(1-standing)+(hz+step.z)*standing;
     footZ=footZ*(1-rest)+(front?.46:-.42)*rest;
     const knead=front?Math.max(0,Math.sin(clock*6+side*Math.PI/2))*.025*pet*(1-standing):0;
-    const footY=.075+step.lift*weights[0]+knead,angles=A.solveLeg(footZ-hz,footY-hy,a,b,front?1:-1);
+    const batting=front&&side===(clock<5?-1:1)?swat:0;footZ+=batting*.22;
+    const footY=.075+step.lift*weights[0]*(1-batting)+knead+batting*.32,angles=A.solveLeg(footZ-hz,footY-hy,a,b,front?1:-1);
     hip.rotation.x=-angles.upper;knee.position.set(0,-a,0);knee.rotation.x=-angles.knee;paw.position.set(0,-b,0);paw.rotation.x=angles.upper+angles.knee+step.pitch*weights[0];
    }
    tail.position.set(.28*(1-standing),(.20+.58*standing)*(1-rest)+.12*rest,(-.25-.47*standing)*(1-rest)-.55*rest);
-   tail.rotation.set(-.15*standing,-1.25*rest+Math.sin(clock*3)*.12*pet+Math.sin(phase*.5)*.08*standing,0);
+   tail.rotation.set(-.15*standing-.35*playing,-1.25*rest+Math.sin(clock*3)*.12*pet+Math.sin(phase*.5)*.08*standing+Math.sin(clock*6)*.17*playing,0);
    ears.forEach((ear,i)=>ear.rotation.z=(i===0?1:-1)*.18+Math.sin(clock*4+i)*.025*pet);
    bow.position.set(0,head.position.y-.32,head.position.z+.20);scarf.position.set(0,head.position.y-.30,head.position.z+.02);
    return standing>.5;

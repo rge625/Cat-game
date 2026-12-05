@@ -84,6 +84,12 @@
       "date": "2026-12-05",
       "title": "Proportional heart stats, sculpted anatomy, smoother walking and care animations",
       "github_branch": "v0.6.5"
+    },
+    {
+      "version": "0.6.6",
+      "date": "2026-12-05",
+      "title": "Feather wand chase with paw swats and a smooth return to idle",
+      "github_branch": "v0.6.6"
     }
   ],
   "updated": "2026-12-05"
