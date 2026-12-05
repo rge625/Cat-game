@@ -13,13 +13,14 @@ const context=vm.createContext({console:{warn(){}},Math,devicePixelRatio:1,
  performance:{now:()=>now},matchMedia:()=>({matches:true}),
  requestAnimationFrame(fn){draw=fn;return 1},cancelAnimationFrame(){},
  ResizeObserver:class{observe(){}disconnect(){}},
- document:{hidden:false,querySelector:()=>null,createElement(){return {getContext(){return new Proxy({},{get:(t,k)=>t[k]||(()=>{}),set:(t,k,v)=>(t[k]=v,true)})}}}}});
+ document:{hidden:false,querySelector:()=>null,createElement(){return {getContext(){return new Proxy({},{get:(t,k)=>t[k]||(k==='createRadialGradient'?()=>({addColorStop(){}}):()=>{}),set:(t,k,v)=>(t[k]=v,true)})}}}}});
 context.window=context;
 vm.runInContext(fs.readFileSync(new URL('dist/vendor/three.min.js',import.meta.url),'utf8'),context);
 context.THREE.WebGLRenderer=class{constructor(){this.shadowMap={}}setPixelRatio(){}setSize(){}render(scene,camera){lastScene=scene;lastCamera=camera}dispose(){}};
 context.THREE.Raycaster=class{setFromCamera(){}intersectObjects(){return hitCat?[{}]:[]}};
 context.THREE.TextureLoader=class{load(){return new context.THREE.Texture()}};
 vm.runInContext(fs.readFileSync(new URL('dist/cafe-cats.js',import.meta.url),'utf8'),context);
+vm.runInContext(fs.readFileSync(new URL('dist/cat-motion.js',import.meta.url),'utf8'),context);
 vm.runInContext(fs.readFileSync(new URL('dist/cat-model.js',import.meta.url),'utf8'),context);
 vm.runInContext(fs.readFileSync(new URL('dist/room3d.js',import.meta.url),'utf8'),context);
 const oldSave={version:1,coins:387,selected:1,cats:[{xp:21},{hunger:33,xp:79,accessory:'bow'},{xp:9}],inventory:{kibble:4,medicine:2},owned:['bow'],daily:{date:'2026-11-02'}};

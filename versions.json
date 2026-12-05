@@ -72,6 +72,12 @@
       "date": "2026-12-05",
       "title": "Bottom coin balance and simplified home overlays",
       "github_branch": "v0.6.3"
+    },
+    {
+      "version": "0.6.4",
+      "date": "2026-12-05",
+      "title": "Top check-in toggle and a smaller wandering cat",
+      "github_branch": "v0.6.4"
     }
   ],
   "updated": "2026-12-05"
