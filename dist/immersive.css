@@ -112,3 +112,28 @@ body:not(.room-mode) #world{opacity:.6}body:not(.room-mode) .workspace{backgroun
  .quick-games,.floating-joys{bottom:184px}
  .room-hint{bottom:169px}.feed-menu{bottom:179px}
 }
+
+/* The room keeps its care panel, bottom wallet, and one sound control. */
+.room-mode .topbar-actions{display:none}
+.room-sound-control{position:fixed;top:29px;right:26px;pointer-events:auto}
+.room-sound-control button{display:flex;align-items:center;gap:6px;background:#fff8e95e;border:1px solid #ffffff60;border-radius:20px;padding:8px 12px;color:#263821;font-size:10px;backdrop-filter:blur(5px)}
+.room-sound-control svg{width:13px;height:13px}
+.dock-tools{display:flex;align-items:center;gap:7px;flex-shrink:0}
+#dock-wallet .coin-balance{padding:6px 8px;gap:5px;font-size:9px;white-space:nowrap;box-shadow:none}
+#dock-wallet .coin{width:17px;height:17px;font-size:10px}
+#dock-wallet .coin-balance strong{font-size:11px}
+#dock-wallet .coin-balance>span:last-child{font-size:8px}
+.dock-title>div:first-child{min-width:0}.dock-title h2{flex-wrap:wrap}
+.cafe-daily-reward{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:20px;padding:20px}
+.cafe-daily-reward h2{font-size:16px}.cafe-daily-reward p{font-size:14px;line-height:1.5;margin-top:6px}
+.cafe-daily-reward .btn{flex-shrink:0}
+@media(max-width:700px){
+ .room-sound-control{top:12px;right:14px}
+ .room-sound-control button{padding:6px 9px;font-size:9px;gap:5px}
+ .room-sound-control svg{width:11px;height:11px}
+ .dock-tools{gap:5px}#dock-wallet .coin-balance{padding:5px 7px;gap:4px}
+ #dock-wallet .coin-balance strong{font-size:10px}
+ .cafe-daily-reward{flex-direction:column;align-items:stretch;padding:16px}
+}
+
+@media(max-width:700px){.dock-title h2>span{display:none}}

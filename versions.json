@@ -66,6 +66,12 @@
       "date": "2026-12-05",
       "title": "Smaller phone overlays and sharper mobile rendering",
       "github_branch": "v0.6.2"
+    },
+    {
+      "version": "0.6.3",
+      "date": "2026-12-05",
+      "title": "Bottom coin balance and simplified home overlays",
+      "github_branch": "v0.6.3"
     }
   ],
   "updated": "2026-12-05"

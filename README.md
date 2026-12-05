@@ -9,13 +9,13 @@ A browser-first cat café game prototype. Run `node build-standalone.mjs` to cre
 - Offline care decay and sickness. Play with a sick cat is locked until medicine and recovery care are complete.
 - Purrfect pairs (memory game) and Treat catcher (20-second reaction game) pay coins even while a cat is sick.
 - Food, medicine, and reusable accessories purchased with earned coins.
-- Daily care goals, daily digital check-ins, visit streaks, and five-stamp coin bonuses.
+- Daily care goals and their reward are available on The café page, alongside daily digital check-ins, visit streaks, and five-stamp coin bonuses.
 - Editable resident profiles, coats, and locally stored replacement photos.
 - Responsive layout, keyboard controls, reduced motion, and browser-local saved progress.
 - An original 3D café with shadows, furniture, a garden window, and dimensional cats.
 - Mouse/finger drag camera orbit, scroll zoom, arrow-key camera controls, and Reset view.
 - Hover or touch strokes pet the cat, increase happiness, and trigger a purring animation. Toggle Sound on for the recorded purr.
-- Compact translucent care, reward, game, and navigation controls over the room. Phone panels have narrower frames, tighter spacing, a smaller care dock and navigation, and more open space around the cat; critical care labels remain available.
+- A clear home screen with a small check-in panel, live coins in the bottom care dock, navigation, and a sound toggle at the top right. Minigames and daily rewards are accessible through their navigation pages. Phone controls use compact spacing and leave more of the room visible.
 - One sound toggle controls real recorded purring and feeding, gentle UI clicks, resting chimes, and relaxed café music. Audio starts off and pauses when the tab is hidden.
 
 ## Rendering performance
@@ -36,6 +36,6 @@ The static website is in `dist/`. It needs no package installation. Web fonts ar
 
 ## Development journal and versions
 
-Read the [development journal](dist/blog/index.html) or its [hosted version](https://little-paws-cafe-ronnie.verve-4139.chatgpt.site/blog/). It covers six gameplay iterations from November 1–2, 2026, plus the journal and repository handoff. The initial 2D build has a screenshot but no saved Git snapshot. Saved source versions are exported to the `v0.2.0`, `v0.3.0`, and `v0.4.0` GitHub branches; `main` is the current v0.6.2 mobile clarity build, also archived in `v0.6.2`. Version 2 of the save format migrates the old sample cats’ care to Zeus, Ralph, and Star, preserving the wallet, inventory, accessories, goals, and café card. See `versions.json` for original local commit hashes. GitHub export commits have their own hashes.
+Read the [development journal](dist/blog/index.html) or its [hosted version](https://little-paws-cafe-ronnie.verve-4139.chatgpt.site/blog/). It covers six gameplay iterations from November 1–2, 2026, plus the journal and repository handoff. The initial 2D build has a screenshot but no saved Git snapshot. Saved source versions are exported to the `v0.2.0`, `v0.3.0`, and `v0.4.0` GitHub branches; `main` is the current v0.6.3 simplified home build, also archived in `v0.6.3`. Version 2 of the save format migrates the old sample cats’ care to Zeus, Ralph, and Star, preserving the wallet, inventory, accessories, goals, and café card. See `versions.json` for original local commit hashes. GitHub export commits have their own hashes.
 
 GitHub contains the portable source, bundled media, credits, and checks. The generated standalone HTML is rebuilt with `node build-standalone.mjs`; private Sites project metadata is not part of the public export. The repository is [rge625/Cat-game](https://github.com/rge625/Cat-game).
