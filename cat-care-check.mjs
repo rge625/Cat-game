@@ -39,3 +39,6 @@ assert.ok(play(3.45).swat>.99&&play(6.45).swat>.99);
 actions.start('play');let maxWeight=0;for(let i=0;i<101;i++){const f=actions.update(.1);maxWeight=Math.max(maxWeight,f.actionWeight)}
 assert.equal(maxWeight,1);assert.equal(actions.active,false);
 console.log('Passed: compact closed chase path, continuous movement, two paw swats, reduced motion and play completion.');
+
+for(const t of[1,2.9,4,5.8,7,8.8]){const e=.0001,a=play(t-e),b=play(t),c=play(t+e);assert.ok(Math.abs((b.x-a.x)/e-(c.x-b.x)/e)<.001,'Chase velocity must stay continuous');const angle=Math.atan2(Math.sin(c.heading-a.heading),Math.cos(c.heading-a.heading));assert.ok(Math.abs(angle)<.003,'Chase heading cannot snap at a turn');assert.ok(Math.hypot(c.toyX-a.toyX,c.toyZ-a.toyZ)<.003,'Feather motion cannot jump');}
+console.log('Passed: continuous chase velocity, eased pause turns and smooth feather direction changes.');

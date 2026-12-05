@@ -96,6 +96,12 @@
       "date": "2026-12-05",
       "title": "User-uploaded textured cat, resident coat adaptation and runtime animation rig",
       "github_branch": "v0.6.7"
+    },
+    {
+      "version": "0.6.8",
+      "date": "2026-12-05",
+      "title": "Smoother planted-foot movement, responsive Play recovery, reference ear and eye colors, no blink polygons",
+      "github_branch": "v0.6.8"
     }
   ],
   "updated": "2026-12-05"

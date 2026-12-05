@@ -1,0 +1,367 @@
+{
+  "source": "../cafe-cats.png",
+  "method": "Original 495 × 619 café poster: 3 × 3 median pixel samples near the ears, with muted per-resident inner-ear tones interpreted from those photos. Outer-ear fur follows the resident coat. Iris colors use the existing photo-reference eye palettes. Small poster photos and lighting limit precision; no AI-enhanced portraits used for color matching.",
+  "ear_samples": {
+    "ralph": {
+      "samples": [
+        [
+          91,
+          161
+        ],
+        [
+          107,
+          163
+        ]
+      ],
+      "colors": [
+        "#312329",
+        "#302f32"
+      ]
+    },
+    "8-ball": {
+      "samples": [
+        [
+          183,
+          162
+        ],
+        [
+          207,
+          161
+        ]
+      ],
+      "colors": [
+        "#3f302b",
+        "#1d0e11"
+      ]
+    },
+    "charlie": {
+      "samples": [
+        [
+          277,
+          161
+        ],
+        [
+          298,
+          163
+        ]
+      ],
+      "colors": [
+        "#141513",
+        "#21221c"
+      ]
+    },
+    "mira": {
+      "samples": [
+        [
+          368,
+          165
+        ],
+        [
+          390,
+          166
+        ]
+      ],
+      "colors": [
+        "#180d0b",
+        "#20110e"
+      ]
+    },
+    "izzy": {
+      "samples": [
+        [
+          91,
+          260
+        ],
+        [
+          110,
+          263
+        ]
+      ],
+      "colors": [
+        "#1b1518",
+        "#373330"
+      ]
+    },
+    "star": {
+      "samples": [
+        [
+          176,
+          263
+        ],
+        [
+          208,
+          265
+        ]
+      ],
+      "colors": [
+        "#332324",
+        "#514142"
+      ]
+    },
+    "ruby": {
+      "samples": [
+        [
+          271,
+          260
+        ],
+        [
+          303,
+          259
+        ]
+      ],
+      "colors": [
+        "#a99fa0",
+        "#ccbfc9"
+      ]
+    },
+    "carrot-cake": {
+      "samples": [
+        [
+          368,
+          263
+        ],
+        [
+          396,
+          262
+        ]
+      ],
+      "colors": [
+        "#8c6e62",
+        "#8e6151"
+      ]
+    },
+    "teddy-bear": {
+      "samples": [
+        [
+          80,
+          361
+        ],
+        [
+          102,
+          361
+        ]
+      ],
+      "colors": [
+        "#64554d",
+        "#9e8988"
+      ]
+    },
+    "goose": {
+      "samples": [
+        [
+          180,
+          360
+        ],
+        [
+          202,
+          364
+        ]
+      ],
+      "colors": [
+        "#bfb2a8",
+        "#63605b"
+      ]
+    },
+    "pumpkin-pie": {
+      "samples": [
+        [
+          278,
+          360
+        ],
+        [
+          299,
+          361
+        ]
+      ],
+      "colors": [
+        "#a3a399",
+        "#91917e"
+      ]
+    },
+    "zoey": {
+      "samples": [
+        [
+          374,
+          359
+        ],
+        [
+          394,
+          361
+        ]
+      ],
+      "colors": [
+        "#3e201e",
+        "#2c9baa"
+      ]
+    },
+    "kieran": {
+      "samples": [
+        [
+          121,
+          459
+        ],
+        [
+          145,
+          460
+        ]
+      ],
+      "colors": [
+        "#5c371f",
+        "#33272b"
+      ]
+    },
+    "zeus": {
+      "samples": [
+        [
+          231,
+          461
+        ],
+        [
+          259,
+          462
+        ]
+      ],
+      "colors": [
+        "#a86d58",
+        "#977a72"
+      ]
+    },
+    "buttercup": {
+      "samples": [
+        [
+          333,
+          460
+        ],
+        [
+          359,
+          460
+        ]
+      ],
+      "colors": [
+        "#96808d",
+        "#a196a2"
+      ]
+    },
+    "soda-pop": {
+      "samples": [
+        [
+          181,
+          554
+        ],
+        [
+          211,
+          554
+        ]
+      ],
+      "colors": [
+        "#997d7a",
+        "#563836"
+      ]
+    },
+    "jelly": {
+      "samples": [
+        [
+          290,
+          553
+        ],
+        [
+          315,
+          554
+        ]
+      ],
+      "colors": [
+        "#ad929b",
+        "#b1a7af"
+      ]
+    }
+  },
+  "inner_ear_colors": {
+    "ralph": "#393035",
+    "8-ball": "#34262a",
+    "charlie": "#292b29",
+    "mira": "#322426",
+    "izzy": "#544b49",
+    "star": "#655158",
+    "ruby": "#aaa0a6",
+    "carrot-cake": "#936e68",
+    "teddy-bear": "#8e7b7e",
+    "goose": "#8b7b77",
+    "pumpkin-pie": "#8d8479",
+    "zoey": "#41292b",
+    "kieran": "#67565e",
+    "zeus": "#ae8174",
+    "buttercup": "#9f8b99",
+    "soda-pop": "#796261",
+    "jelly": "#ad979f"
+  },
+  "outer_ear_colors": {
+    "ralph": [
+      "#252625",
+      "#252625"
+    ],
+    "8-ball": [
+      "#232421",
+      "#232421"
+    ],
+    "charlie": [
+      "#232724",
+      "#232724"
+    ],
+    "mira": [
+      "#292320",
+      "#292320"
+    ],
+    "izzy": [
+      "#5a5548",
+      "#514d41"
+    ],
+    "star": [
+      "#73787a",
+      "#73787a"
+    ],
+    "ruby": [
+      "#999d97",
+      "#999d97"
+    ],
+    "carrot-cake": [
+      "#8c7664",
+      "#514a40"
+    ],
+    "teddy-bear": [
+      "#828a88",
+      "#828a88"
+    ],
+    "goose": [
+      "#252c29",
+      "#252c29"
+    ],
+    "pumpkin-pie": [
+      "#82795f",
+      "#82795f"
+    ],
+    "zoey": [
+      "#24201f",
+      "#24201f"
+    ],
+    "kieran": [
+      "#60676b",
+      "#60676b"
+    ],
+    "zeus": [
+      "#b58e66",
+      "#b58e66"
+    ],
+    "buttercup": [
+      "#949b98",
+      "#949b98"
+    ],
+    "soda-pop": [
+      "#544640",
+      "#544640"
+    ],
+    "jelly": [
+      "#9b9f9c",
+      "#9b9f9c"
+    ]
+  }
+}

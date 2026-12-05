@@ -19,6 +19,9 @@ window.CAFE_CATS=[
  ['soda-pop','Soda Pop','point','Cream fur, a dark face, and blue eyes.',196,574,'#7fa9c4'],
  ['jelly','Jelly','silver','A soft silver tabby coat.',302,574,'#8fa981']
 ].map(([id,name,coat,bio,x,y,eyeColor])=>({id,name,coat,bio,portrait:[x,y],eyeColor}));
+// Ear tones interpreted from the original café poster, not the enhanced copies.
+window.CAFE_EAR_OUTER={"ralph":["#252625","#252625"],"8-ball":["#232421","#232421"],"charlie":["#232724","#232724"],"mira":["#292320","#292320"],"izzy":["#5a5548","#514d41"],"star":["#73787a","#73787a"],"ruby":["#999d97","#999d97"],"carrot-cake":["#8c7664","#514a40"],"teddy-bear":["#828a88","#828a88"],"goose":["#252c29","#252c29"],"pumpkin-pie":["#82795f","#82795f"],"zoey":["#24201f","#24201f"],"kieran":["#60676b","#60676b"],"zeus":["#b58e66","#b58e66"],"buttercup":["#949b98","#949b98"],"soda-pop":["#544640","#544640"],"jelly":["#9b9f9c","#9b9f9c"]};
+window.CAFE_EAR_INNER={"ralph":"#393035","8-ball":"#34262a","charlie":"#292b29","mira":"#322426","izzy":"#544b49","star":"#655158","ruby":"#aaa0a6","carrot-cake":"#936e68","teddy-bear":"#8e7b7e","goose":"#8b7b77","pumpkin-pie":"#8d8479","zoey":"#41292b","kieran":"#67565e","zeus":"#ae8174","buttercup":"#9f8b99","soda-pop":"#796261","jelly":"#ad979f"};
 window.cafeImage=name=>window.CAFE_IMAGE_ASSETS?.[name]||'assets/'+name;
 window.CAFE_ENHANCED_PORTRAITS=true;
 try{window.CAFE_ENHANCED_PORTRAITS=localStorage.getItem('little-beans-portrait-style')!=='original'}catch{}

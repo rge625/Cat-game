@@ -42,6 +42,7 @@
     "author_url": "https://sketchfab.com/empire2ofearth",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "modifications": "User-supplied download; rescaled, recolored per resident, converted to physically lit rendering, and given an approximate runtime skeleton with care and chase poses. Original geometry and texture retained in the asset folder."
+    "modifications": "User-supplied download; rescaled, recolored per resident, converted to physically lit rendering, and given an approximate runtime skeleton with care and chase poses. Original geometry and texture retained in the asset folder. Follow-up: planted-foot IK and smoothed transforms; per-resident ears and iris recoloring using the original café poster; removed added eyelid/blink meshes.",
+    "color_reference": "cat-model/reference-colors.json"
   }
 }
